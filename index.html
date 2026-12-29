@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<title>NEXORA — Secure Virtual Space</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ background:#080d18;color:#f4f7ff;
+ font-family:Arial,sans-serif;
+ min-height:100vh;padding:22px 17px 35px;
+}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:800;letter-spacing:3px}
+.logo span{color:#42d9ae}
+.profile{background:#17243a;padding:11px 14px;border-radius:14px}
+h2{margin-top:32px;font-size:25px}
+.sub{color:#8795aa;margin-top:8px;font-size:13px}
+.card{
+ background:linear-gradient(135deg,#142d3b,#17203d);
+ border:1px solid #263b50;border-radius:20px;
+ padding:20px;margin-top:24px;
+}
+.card small{color:#a7b8ca}
+.storage{font-size:27px;font-weight:bold;margin:13px 0}
+.bar{height:8px;background:#334155;border-radius:10px;overflow:hidden}
+.fill{height:100%;width:0;background:#42d9ae}
+.status{color:#42d9ae;font-size:12px;margin-top:12px}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
+button{
+ border:0;border-radius:13px;padding:15px;
+ background:#173e39;color:white;font-weight:bold;
+ cursor:pointer;font-size:13px;
+}
+button.secondary{background:#1a263a}
+h3{margin-top:30px;margin-bottom:15px}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.app{
+ background:#121d30;border:1px solid #25344a;
+ border-radius:16px;padding:19px 12px;
+ min-height:112px;
+}
+.app .emoji{font-size:26px}
+.app strong{display:block;margin-top:12px;font-size:14px}
+.app small{color:#8998ad;font-size:11px}
+nav{
+ position:fixed;bottom:0;left:0;right:0;
+ background:#101a2b;border-top:1px solid #26364a;
+ display:flex;justify-content:space-around;padding:14px 4px;
+}
+nav button{background:transparent;padding:8px;color:#a9b8cb}
+nav button.active{color:#42d9ae}
+footer{text-align:center;color:#62738b;font-size:11px;margin:32px 0 65px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">NEX<span>O</span>RA</div>
+ <div class="profile">◉ My Space</div>
+</header>
+
+<h2>Virtual Phone</h2>
+<p class="sub">Your private digital environment</p>
+
+<section class="card">
+ <small>PRIVATE CLOUD STORAGE</small>
+ <div class="storage">Your Secure Vault</div>
+ <div class="bar"><div class="fill"></div></div>
+ <div class="status">● Secure workspace preview</div>
+</section>
+
+<div class="actions">
+ <button onclick="showMessage('App Workspace')">▦ Browse Apps</button>
+ <button class="secondary" onclick="showMessage('Cloud Storage')">☁ My Files</button>
+</div>
+
+<h3>Your Workspace</h3>
+<div class="apps">
+ <div class="app"><div class="emoji">📁</div><strong>My Files</strong><small>Private documents</small></div>
+ <div class="app"><div class="emoji">🔐</div><strong>Security</strong><small>Security center</small></div>
+ <div class="app"><div class="emoji">⚙️</div><strong>Settings</strong><small>Personalize space</small></div>
+ <div class="app"><div class="emoji">📱</div><strong>App Space</strong><small>Virtual workspace</small></div>
+</div>
+
+<footer>NEXORA • PRIVATE DIGITAL ECOSYSTEM</footer>
+
+<nav>
+ <button class="active" onclick="showMessage('Home')">⌂ Home</button>
+ <button onclick="showMessage('Apps')">▦ Apps</button>
+ <button onclick="showMessage('Files')">▤ Files</button>
+ <button onclick="showMessage('Settings')">⚙ Settings</button>
+</nav>
+
+<script>
+function showMessage(name){
+ alert(name+" — NEXORA prototype");
+}
+</script>
+</body>
+</html>
